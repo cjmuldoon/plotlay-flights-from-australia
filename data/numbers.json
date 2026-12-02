@@ -235,6 +235,1608 @@
  },
  "last_full_year": 2025,
  "unmapped": [],
+ "rank_destinations": {
+  "2009": [
+   {
+    "name": "Singapore",
+    "passengers": 3921126,
+    "share": 16.07,
+    "pts": null
+   },
+   {
+    "name": "Auckland",
+    "passengers": 3291751,
+    "share": 13.49,
+    "pts": null
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2025272,
+    "share": 8.3,
+    "pts": null
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1399382,
+    "share": 5.73,
+    "pts": null
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1336477,
+    "share": 5.48,
+    "pts": null
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1263099,
+    "share": 5.18,
+    "pts": null
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1202021,
+    "share": 4.92,
+    "pts": null
+   },
+   {
+    "name": "Dubai",
+    "passengers": 1194797,
+    "share": 4.9,
+    "pts": null
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 1060780,
+    "share": 4.35,
+    "pts": null
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 787837,
+    "share": 3.23,
+    "pts": null
+   }
+  ],
+  "2010": [
+   {
+    "name": "Singapore",
+    "passengers": 4030442,
+    "share": 15.04,
+    "pts": -1.02
+   },
+   {
+    "name": "Auckland",
+    "passengers": 3437872,
+    "share": 12.83,
+    "pts": -0.65
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2067887,
+    "share": 7.72,
+    "pts": -0.58
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1812638,
+    "share": 6.77,
+    "pts": 1.03
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1583029,
+    "share": 5.91,
+    "pts": 0.43
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 1456268,
+    "share": 5.44,
+    "pts": 1.09
+   },
+   {
+    "name": "Dubai",
+    "passengers": 1359327,
+    "share": 5.07,
+    "pts": 0.18
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1232393,
+    "share": 4.6,
+    "pts": -0.58
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1150916,
+    "share": 4.3,
+    "pts": -0.63
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 785704,
+    "share": 2.93,
+    "pts": -0.3
+   }
+  ],
+  "2011": [
+   {
+    "name": "Singapore",
+    "passengers": 4256610,
+    "share": 15.12,
+    "pts": 0.07
+   },
+   {
+    "name": "Auckland",
+    "passengers": 3643789,
+    "share": 12.94,
+    "pts": 0.11
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2082312,
+    "share": 7.4,
+    "pts": -0.32
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1891972,
+    "share": 6.72,
+    "pts": -0.05
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 1772747,
+    "share": 6.3,
+    "pts": 0.86
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1672912,
+    "share": 5.94,
+    "pts": 0.03
+   },
+   {
+    "name": "Dubai",
+    "passengers": 1361753,
+    "share": 4.84,
+    "pts": -0.24
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1183861,
+    "share": 4.2,
+    "pts": -0.09
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1047772,
+    "share": 3.72,
+    "pts": -0.88
+   },
+   {
+    "name": "Nadi",
+    "passengers": 798345,
+    "share": 2.84,
+    "pts": 0.03
+   }
+  ],
+  "2012": [
+   {
+    "name": "Singapore",
+    "passengers": 4665218,
+    "share": 15.76,
+    "pts": 0.64
+   },
+   {
+    "name": "Auckland",
+    "passengers": 3717164,
+    "share": 12.55,
+    "pts": -0.39
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2136798,
+    "share": 7.22,
+    "pts": -0.18
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1972578,
+    "share": 6.66,
+    "pts": -0.06
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 1854132,
+    "share": 6.26,
+    "pts": -0.03
+   },
+   {
+    "name": "Dubai",
+    "passengers": 1695635,
+    "share": 5.73,
+    "pts": 0.89
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1641546,
+    "share": 5.54,
+    "pts": -0.4
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1319465,
+    "share": 4.46,
+    "pts": 0.25
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1008363,
+    "share": 3.41,
+    "pts": -0.32
+   },
+   {
+    "name": "Nadi",
+    "passengers": 788877,
+    "share": 2.66,
+    "pts": -0.17
+   }
+  ],
+  "2013": [
+   {
+    "name": "Singapore",
+    "passengers": 4815940,
+    "share": 15.36,
+    "pts": -0.39
+   },
+   {
+    "name": "Auckland",
+    "passengers": 3868064,
+    "share": 12.34,
+    "pts": -0.21
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2404485,
+    "share": 7.67,
+    "pts": 1.01
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2198465,
+    "share": 7.01,
+    "pts": 1.29
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2103460,
+    "share": 6.71,
+    "pts": -0.51
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 1876036,
+    "share": 5.99,
+    "pts": -0.28
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1670316,
+    "share": 5.33,
+    "pts": -0.22
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1290964,
+    "share": 4.12,
+    "pts": -0.34
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 994235,
+    "share": 3.17,
+    "pts": -0.23
+   },
+   {
+    "name": "Nadi",
+    "passengers": 796302,
+    "share": 2.54,
+    "pts": -0.12
+   }
+  ],
+  "2014": [
+   {
+    "name": "Singapore",
+    "passengers": 4823361,
+    "share": 14.56,
+    "pts": -0.81
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4059149,
+    "share": 12.25,
+    "pts": -0.09
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2877474,
+    "share": 8.68,
+    "pts": 1.01
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2399748,
+    "share": 7.24,
+    "pts": 0.23
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 2268158,
+    "share": 6.85,
+    "pts": 0.86
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2227980,
+    "share": 6.72,
+    "pts": 0.01
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1707416,
+    "share": 5.15,
+    "pts": -0.18
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1113445,
+    "share": 3.36,
+    "pts": -0.76
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1058107,
+    "share": 3.19,
+    "pts": 0.02
+   },
+   {
+    "name": "Nadi",
+    "passengers": 815316,
+    "share": 2.46,
+    "pts": -0.08
+   }
+  ],
+  "2015": [
+   {
+    "name": "Singapore",
+    "passengers": 5009793,
+    "share": 14.37,
+    "pts": -0.19
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4273325,
+    "share": 12.26,
+    "pts": 0.01
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2464189,
+    "share": 7.07,
+    "pts": -0.18
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2421357,
+    "share": 6.94,
+    "pts": 0.22
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2402950,
+    "share": 6.89,
+    "pts": -1.79
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 2371767,
+    "share": 6.8,
+    "pts": -0.04
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1845311,
+    "share": 5.29,
+    "pts": 0.14
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1214929,
+    "share": 3.48,
+    "pts": 0.12
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1116591,
+    "share": 3.2,
+    "pts": 0.01
+   },
+   {
+    "name": "Abu Dhabi",
+    "passengers": 1052326,
+    "share": 3.02,
+    "pts": 0.65
+   }
+  ],
+  "2016": [
+   {
+    "name": "Singapore",
+    "passengers": 5226222,
+    "share": 13.89,
+    "pts": -0.48
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4486358,
+    "share": 11.93,
+    "pts": -0.33
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 2766278,
+    "share": 7.35,
+    "pts": 0.55
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2571454,
+    "share": 6.84,
+    "pts": -0.11
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2428888,
+    "share": 6.46,
+    "pts": -0.43
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2384909,
+    "share": 6.34,
+    "pts": -0.73
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1828229,
+    "share": 4.86,
+    "pts": -0.43
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1291262,
+    "share": 3.43,
+    "pts": -0.05
+   },
+   {
+    "name": "Abu Dhabi",
+    "passengers": 1212349,
+    "share": 3.22,
+    "pts": 0.2
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1168087,
+    "share": 3.11,
+    "pts": -0.1
+   }
+  ],
+  "2017": [
+   {
+    "name": "Singapore",
+    "passengers": 5418149,
+    "share": 13.68,
+    "pts": -0.22
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4495276,
+    "share": 11.35,
+    "pts": -0.58
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2680181,
+    "share": 6.77,
+    "pts": -0.07
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2544410,
+    "share": 6.42,
+    "pts": -0.03
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 2529054,
+    "share": 6.38,
+    "pts": -0.97
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2460197,
+    "share": 6.21,
+    "pts": -0.13
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1841834,
+    "share": 4.65,
+    "pts": -0.21
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1403985,
+    "share": 3.54,
+    "pts": 0.11
+   },
+   {
+    "name": "Abu Dhabi",
+    "passengers": 1265164,
+    "share": 3.19,
+    "pts": -0.03
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1211430,
+    "share": 3.06,
+    "pts": -0.05
+   }
+  ],
+  "2018": [
+   {
+    "name": "Singapore",
+    "passengers": 5626014,
+    "share": 13.53,
+    "pts": -0.14
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4480670,
+    "share": 10.78,
+    "pts": -0.57
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 2847019,
+    "share": 6.85,
+    "pts": 0.46
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2790965,
+    "share": 6.71,
+    "pts": -0.05
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2586823,
+    "share": 6.22,
+    "pts": 0.01
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2274132,
+    "share": 5.47,
+    "pts": -0.95
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1851815,
+    "share": 4.45,
+    "pts": -0.2
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1385144,
+    "share": 3.33,
+    "pts": -0.21
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 1265250,
+    "share": 3.04,
+    "pts": 0
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1248858,
+    "share": 3,
+    "pts": -0.05
+   }
+  ],
+  "2019": [
+   {
+    "name": "Singapore",
+    "passengers": 5890913,
+    "share": 13.86,
+    "pts": 0.33
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4475525,
+    "share": 10.53,
+    "pts": -0.25
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 3095641,
+    "share": 7.28,
+    "pts": 0.43
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2815983,
+    "share": 6.62,
+    "pts": -0.09
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2438202,
+    "share": 5.74,
+    "pts": -0.49
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 2392971,
+    "share": 5.63,
+    "pts": 0.16
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1897277,
+    "share": 4.46,
+    "pts": 0.01
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 1317679,
+    "share": 3.1,
+    "pts": 0.06
+   },
+   {
+    "name": "Doha",
+    "passengers": 1275160,
+    "share": 3,
+    "pts": 0.23
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 1239965,
+    "share": 2.92,
+    "pts": -0.09
+   }
+  ],
+  "2020": [
+   {
+    "name": "Singapore",
+    "passengers": 1241714,
+    "share": 13.35,
+    "pts": -0.51
+   },
+   {
+    "name": "Auckland",
+    "passengers": 1059053,
+    "share": 11.38,
+    "pts": 0.86
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 629324,
+    "share": 6.77,
+    "pts": -0.52
+   },
+   {
+    "name": "Dubai",
+    "passengers": 578833,
+    "share": 6.22,
+    "pts": 0.49
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 503357,
+    "share": 5.41,
+    "pts": -0.22
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 463936,
+    "share": 4.99,
+    "pts": -1.64
+   },
+   {
+    "name": "Doha",
+    "passengers": 460343,
+    "share": 4.95,
+    "pts": 1.95
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 432073,
+    "share": 4.64,
+    "pts": 0.18
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 318876,
+    "share": 3.43,
+    "pts": 0.33
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 283981,
+    "share": 3.05,
+    "pts": 0.14
+   }
+  ],
+  "2021": [
+   {
+    "name": "Auckland",
+    "passengers": 389652,
+    "share": 25.05,
+    "pts": 13.67
+   },
+   {
+    "name": "Singapore",
+    "passengers": 243850,
+    "share": 15.68,
+    "pts": 2.33
+   },
+   {
+    "name": "Doha",
+    "passengers": 145124,
+    "share": 9.33,
+    "pts": 4.38
+   },
+   {
+    "name": "Dubai",
+    "passengers": 136421,
+    "share": 8.77,
+    "pts": 2.55
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 69114,
+    "share": 4.44,
+    "pts": -0.2
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 63383,
+    "share": 4.08,
+    "pts": 1.02
+   },
+   {
+    "name": "Abu Dhabi",
+    "passengers": 53775,
+    "share": 3.46,
+    "pts": 0.93
+   },
+   {
+    "name": "Wellington",
+    "passengers": 47352,
+    "share": 3.04,
+    "pts": 1.15
+   },
+   {
+    "name": "Nadi",
+    "passengers": 42494,
+    "share": 2.73,
+    "pts": 0.92
+   },
+   {
+    "name": "Queenstown",
+    "passengers": 38326,
+    "share": 2.46,
+    "pts": 0.73
+   }
+  ],
+  "2022": [
+   {
+    "name": "Singapore",
+    "passengers": 4046089,
+    "share": 21.21,
+    "pts": 5.53
+   },
+   {
+    "name": "Auckland",
+    "passengers": 2092643,
+    "share": 10.97,
+    "pts": -14.08
+   },
+   {
+    "name": "Dubai",
+    "passengers": 1621092,
+    "share": 8.5,
+    "pts": -0.27
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 1424669,
+    "share": 7.47,
+    "pts": 7.47
+   },
+   {
+    "name": "Doha",
+    "passengers": 1014375,
+    "share": 5.32,
+    "pts": -4.01
+   },
+   {
+    "name": "Nadi",
+    "passengers": 802107,
+    "share": 4.2,
+    "pts": 1.47
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 776424,
+    "share": 4.07,
+    "pts": -0.37
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 701089,
+    "share": 3.67,
+    "pts": 2.82
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 516123,
+    "share": 2.71,
+    "pts": 1.95
+   },
+   {
+    "name": "Christchurch",
+    "passengers": 441136,
+    "share": 2.31,
+    "pts": -1.76
+   }
+  ],
+  "2023": [
+   {
+    "name": "Singapore",
+    "passengers": 5722516,
+    "share": 15.99,
+    "pts": -5.21
+   },
+   {
+    "name": "Auckland",
+    "passengers": 3689657,
+    "share": 10.31,
+    "pts": -0.66
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 3267829,
+    "share": 9.13,
+    "pts": 1.67
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2205836,
+    "share": 6.17,
+    "pts": -2.33
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1824992,
+    "share": 5.1,
+    "pts": 1.43
+   },
+   {
+    "name": "Doha",
+    "passengers": 1486150,
+    "share": 4.15,
+    "pts": -1.16
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 1383832,
+    "share": 3.87,
+    "pts": 2.59
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 1126237,
+    "share": 3.15,
+    "pts": 1.61
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1116373,
+    "share": 3.12,
+    "pts": -0.95
+   },
+   {
+    "name": "Nadi",
+    "passengers": 1088396,
+    "share": 3.04,
+    "pts": -1.16
+   }
+  ],
+  "2024": [
+   {
+    "name": "Singapore",
+    "passengers": 6188082,
+    "share": 14.96,
+    "pts": -1.03
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4001925,
+    "share": 9.68,
+    "pts": -0.64
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 3869764,
+    "share": 9.36,
+    "pts": 0.22
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2223205,
+    "share": 5.38,
+    "pts": -0.79
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 1876016,
+    "share": 4.54,
+    "pts": 0.67
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1852366,
+    "share": 4.48,
+    "pts": -0.62
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 1618996,
+    "share": 3.91,
+    "pts": 0.77
+   },
+   {
+    "name": "Doha",
+    "passengers": 1492364,
+    "share": 3.61,
+    "pts": -0.55
+   },
+   {
+    "name": "Los Angeles",
+    "passengers": 1192245,
+    "share": 2.88,
+    "pts": -0.24
+   },
+   {
+    "name": "Nadi",
+    "passengers": 1182984,
+    "share": 2.86,
+    "pts": -0.18
+   }
+  ],
+  "2025": [
+   {
+    "name": "Singapore",
+    "passengers": 6473989,
+    "share": 14.44,
+    "pts": -0.53
+   },
+   {
+    "name": "Denpasar",
+    "passengers": 4116404,
+    "share": 9.18,
+    "pts": -0.18
+   },
+   {
+    "name": "Auckland",
+    "passengers": 4105232,
+    "share": 9.15,
+    "pts": -0.52
+   },
+   {
+    "name": "Dubai",
+    "passengers": 2420770,
+    "share": 5.4,
+    "pts": 0.02
+   },
+   {
+    "name": "Hong Kong",
+    "passengers": 2322714,
+    "share": 5.18,
+    "pts": 0.64
+   },
+   {
+    "name": "Kuala Lumpur",
+    "passengers": 1978247,
+    "share": 4.41,
+    "pts": -0.07
+   },
+   {
+    "name": "Doha",
+    "passengers": 1780808,
+    "share": 3.97,
+    "pts": 0.36
+   },
+   {
+    "name": "Tokyo",
+    "passengers": 1694555,
+    "share": 3.78,
+    "pts": -0.14
+   },
+   {
+    "name": "Bangkok",
+    "passengers": 1388744,
+    "share": 3.1,
+    "pts": 0.27
+   },
+   {
+    "name": "Nadi",
+    "passengers": 1207858,
+    "share": 2.69,
+    "pts": -0.17
+   }
+  ]
+ },
+ "rank_departures": {
+  "2009": [
+   {
+    "name": "Sydney",
+    "passengers": 10635270,
+    "share": 43.57,
+    "pts": null
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 5130352,
+    "share": 21.02,
+    "pts": null
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4117171,
+    "share": 16.87,
+    "pts": null
+   },
+   {
+    "name": "Perth",
+    "passengers": 2774737,
+    "share": 11.37,
+    "pts": null
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 636332,
+    "share": 2.61,
+    "pts": null
+   }
+  ],
+  "2010": [
+   {
+    "name": "Sydney",
+    "passengers": 11455537,
+    "share": 42.76,
+    "pts": -0.81
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 5872511,
+    "share": 21.92,
+    "pts": 0.9
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4282257,
+    "share": 15.98,
+    "pts": -0.88
+   },
+   {
+    "name": "Perth",
+    "passengers": 3133709,
+    "share": 11.7,
+    "pts": 0.33
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 786669,
+    "share": 2.94,
+    "pts": 0.33
+   }
+  ],
+  "2011": [
+   {
+    "name": "Sydney",
+    "passengers": 11748582,
+    "share": 41.73,
+    "pts": -1.03
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 6460958,
+    "share": 22.95,
+    "pts": 1.03
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4444867,
+    "share": 15.79,
+    "pts": -0.2
+   },
+   {
+    "name": "Perth",
+    "passengers": 3349468,
+    "share": 11.9,
+    "pts": 0.2
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 715863,
+    "share": 2.54,
+    "pts": -0.39
+   }
+  ],
+  "2012": [
+   {
+    "name": "Sydney",
+    "passengers": 12369193,
+    "share": 41.78,
+    "pts": 0.05
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 6819242,
+    "share": 23.03,
+    "pts": 0.08
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4471413,
+    "share": 15.1,
+    "pts": -0.69
+   },
+   {
+    "name": "Perth",
+    "passengers": 3618768,
+    "share": 12.22,
+    "pts": 0.33
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 824424,
+    "share": 2.78,
+    "pts": 0.24
+   }
+  ],
+  "2013": [
+   {
+    "name": "Sydney",
+    "passengers": 12933885,
+    "share": 41.26,
+    "pts": -0.51
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 7312143,
+    "share": 23.33,
+    "pts": 0.3
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4669141,
+    "share": 14.9,
+    "pts": -0.21
+   },
+   {
+    "name": "Perth",
+    "passengers": 3919840,
+    "share": 12.51,
+    "pts": 0.28
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 864905,
+    "share": 2.76,
+    "pts": -0.03
+   }
+  ],
+  "2014": [
+   {
+    "name": "Sydney",
+    "passengers": 13315835,
+    "share": 40.19,
+    "pts": -1.07
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 8022466,
+    "share": 24.21,
+    "pts": 0.88
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4964981,
+    "share": 14.98,
+    "pts": 0.09
+   },
+   {
+    "name": "Perth",
+    "passengers": 4180407,
+    "share": 12.62,
+    "pts": 0.11
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 967265,
+    "share": 2.92,
+    "pts": 0.37
+   }
+  ],
+  "2015": [
+   {
+    "name": "Sydney",
+    "passengers": 13911228,
+    "share": 39.9,
+    "pts": -0.29
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 8859316,
+    "share": 25.41,
+    "pts": 1.2
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 5238522,
+    "share": 15.02,
+    "pts": 0.04
+   },
+   {
+    "name": "Perth",
+    "passengers": 4192833,
+    "share": 12.03,
+    "pts": -0.59
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 942967,
+    "share": 2.7,
+    "pts": 0.05
+   }
+  ],
+  "2016": [
+   {
+    "name": "Sydney",
+    "passengers": 15111977,
+    "share": 40.17,
+    "pts": 0.28
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 9642586,
+    "share": 25.63,
+    "pts": 0.22
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 5449744,
+    "share": 14.49,
+    "pts": -0.54
+   },
+   {
+    "name": "Perth",
+    "passengers": 4379175,
+    "share": 11.64,
+    "pts": -0.38
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 1093558,
+    "share": 2.91,
+    "pts": 0.2
+   }
+  ],
+  "2017": [
+   {
+    "name": "Sydney",
+    "passengers": 16038186,
+    "share": 40.48,
+    "pts": 0.31
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 10323782,
+    "share": 26.06,
+    "pts": 0.43
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 5729341,
+    "share": 14.46,
+    "pts": -0.03
+   },
+   {
+    "name": "Perth",
+    "passengers": 4385467,
+    "share": 11.07,
+    "pts": -0.57
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 1080098,
+    "share": 2.73,
+    "pts": -0.18
+   }
+  ],
+  "2018": [
+   {
+    "name": "Sydney",
+    "passengers": 16762485,
+    "share": 40.32,
+    "pts": -0.17
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 11255696,
+    "share": 27.07,
+    "pts": 1.01
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 6112234,
+    "share": 14.7,
+    "pts": 0.24
+   },
+   {
+    "name": "Perth",
+    "passengers": 4365971,
+    "share": 10.5,
+    "pts": -0.57
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 1025961,
+    "share": 2.47,
+    "pts": 0.04
+   }
+  ],
+  "2019": [
+   {
+    "name": "Sydney",
+    "passengers": 16890441,
+    "share": 39.73,
+    "pts": -0.58
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 11736606,
+    "share": 27.61,
+    "pts": 0.54
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 6425564,
+    "share": 15.12,
+    "pts": 0.41
+   },
+   {
+    "name": "Perth",
+    "passengers": 4363180,
+    "share": 10.26,
+    "pts": -0.24
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 1128592,
+    "share": 2.65,
+    "pts": 0.19
+   }
+  ],
+  "2020": [
+   {
+    "name": "Sydney",
+    "passengers": 3782912,
+    "share": 40.67,
+    "pts": 0.93
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 2516994,
+    "share": 27.06,
+    "pts": -0.55
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 1388291,
+    "share": 14.92,
+    "pts": -0.19
+   },
+   {
+    "name": "Perth",
+    "passengers": 978960,
+    "share": 10.52,
+    "pts": 0.26
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 240959,
+    "share": 2.59,
+    "pts": -0.06
+   }
+  ],
+  "2021": [
+   {
+    "name": "Sydney",
+    "passengers": 729529,
+    "share": 46.9,
+    "pts": 6.24
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 396590,
+    "share": 25.5,
+    "pts": -1.56
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 247999,
+    "share": 15.94,
+    "pts": 1.02
+   },
+   {
+    "name": "Perth",
+    "passengers": 90651,
+    "share": 5.83,
+    "pts": -4.7
+   },
+   {
+    "name": "Gold Coast",
+    "passengers": 44244,
+    "share": 2.84,
+    "pts": 0.61
+   }
+  ],
+  "2022": [
+   {
+    "name": "Sydney",
+    "passengers": 8183300,
+    "share": 42.89,
+    "pts": -4.01
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 5407527,
+    "share": 28.34,
+    "pts": 2.84
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 2529337,
+    "share": 13.26,
+    "pts": -2.69
+   },
+   {
+    "name": "Perth",
+    "passengers": 1871003,
+    "share": 9.81,
+    "pts": 3.98
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 409977,
+    "share": 2.15,
+    "pts": -0.15
+   }
+  ],
+  "2023": [
+   {
+    "name": "Sydney",
+    "passengers": 14639041,
+    "share": 40.92,
+    "pts": -1.98
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 10001959,
+    "share": 27.96,
+    "pts": -0.39
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 4845468,
+    "share": 13.54,
+    "pts": 0.29
+   },
+   {
+    "name": "Perth",
+    "passengers": 3885836,
+    "share": 10.86,
+    "pts": 1.05
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 881114,
+    "share": 2.46,
+    "pts": 0.31
+   }
+  ],
+  "2024": [
+   {
+    "name": "Sydney",
+    "passengers": 16403641,
+    "share": 39.66,
+    "pts": -1.25
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 11496036,
+    "share": 27.8,
+    "pts": -0.16
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 6146538,
+    "share": 14.86,
+    "pts": 1.32
+   },
+   {
+    "name": "Perth",
+    "passengers": 4799026,
+    "share": 11.6,
+    "pts": 0.74
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 964443,
+    "share": 2.33,
+    "pts": -0.13
+   }
+  ],
+  "2025": [
+   {
+    "name": "Sydney",
+    "passengers": 17261943,
+    "share": 38.49,
+    "pts": -1.17
+   },
+   {
+    "name": "Melbourne",
+    "passengers": 12271060,
+    "share": 27.36,
+    "pts": -0.44
+   },
+   {
+    "name": "Brisbane",
+    "passengers": 6953971,
+    "share": 15.51,
+    "pts": 0.64
+   },
+   {
+    "name": "Perth",
+    "passengers": 5395068,
+    "share": 12.03,
+    "pts": 0.43
+   },
+   {
+    "name": "Adelaide",
+    "passengers": 1162680,
+    "share": 2.59,
+    "pts": 0.26
+   }
+  ]
+ },
  "routes_ever": 308,
  "airports": 119,
  "matched_years": 305,

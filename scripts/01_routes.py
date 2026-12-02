@@ -2,7 +2,8 @@
 # passengers on scheduled international flights between each Australian city and each foreign city, by month, from
 # January 2009 to the latest month published. Writes
 #   data/routes_12m.csv      one row per city pair: the latest 12 months, both directions added up, with airport codes
-#   data/routes_by_year.csv  route, year, passengers for the complete calendar years (2009 to the last full year)
+#   data/routes_by_year.csv  route, year, passengers, foreign city, country, Australian city and departure airport, for
+#                            the complete calendar years (2009 to the last full year)
 #   data/numbers_py.json     the totals the page and video quote
 # Cities are drawn at their main international airport (codes below): BITRE reports cities, not airports.
 #   python3 -I py/01_routes.py raw/citypairs.xlsx data
@@ -64,14 +65,32 @@ with open(f'{out}/routes_12m.csv', 'w', newline='') as f:
     for (a, b), x in lst: w.writerow([a, b, x['country'], AUS[a], FOREIGN[b], x['pax'], x['in'], x['out']])
 # calendar years complete: up to the last December published
 last_full = max(m.year for m in months if m.month == 12)
-by = collections.Counter(); yt = collections.Counter(); yr_routes = collections.defaultdict(set)
+by = collections.Counter(); yt = collections.Counter(); yr_routes = collections.defaultdict(set); names = {}
 for r in rows:
     if r['m'].year > last_full or r['pax'] <= 0 or r['aus'] not in AUS or r['for'] not in FOREIGN: continue
     k = f"{AUS[r['aus']]}-{FOREIGN[r['for']]}"
     by[(k, r['m'].year)] += r['pax']; yt[r['m'].year] += r['pax']; yr_routes[r['m'].year].add(k)
+    names[k] = (r['for'], r['country'], r['aus'])
+# (each route with its foreign city, country and Australian city, for the rankings by year)
 with open(f'{out}/routes_by_year.csv', 'w', newline='') as f:
-    w = csv.writer(f); w.writerow(['route', 'year', 'passengers'])
-    for (k, y), v in sorted(by.items(), key=lambda kv: (kv[0][1], kv[0][0])): w.writerow([k, y, v])
+    w = csv.writer(f); w.writerow(['route', 'year', 'passengers', 'foreign_city', 'country', 'australian_city', 'departure'])
+    for (k, y), v in sorted(by.items(), key=lambda kv: (kv[0][1], kv[0][0])): fc, co, au = names[k]; w.writerow([k, y, v, fc, co, au, f'{au} ({AUS[au]})'])
+# the rankings each year: top 10 foreign cities and top 5 Australian airports, each with its share of the year's
+# passengers and the change in share on the year before, in percentage points
+def ranks(col, n):
+    out_ = {}
+    years = sorted(yt)
+    for i, y in enumerate(years):
+        tot = collections.Counter()
+        for (k, yy), v in by.items():
+            if yy == y: tot[names[k][col]] += v
+        prev = collections.Counter()
+        if i:
+            for (k, yy), v in by.items():
+                if yy == years[i - 1]: prev[names[k][col]] += v
+        T, P = sum(tot.values()), sum(prev.values())
+        out_[str(y)] = [{'name': nm, 'passengers': v, 'share': round(100 * v / T, 2), 'pts': round(100 * v / T - 100 * prev[nm] / P, 2) if i else None} for nm, v in tot.most_common(n)]
+    return out_
 by_city = collections.Counter(); by_country = collections.Counter()
 for (a, b), x in lst: by_city[a] += x['pax']; by_country[x['country']] += x['pax']
 total = sum(x['pax'] for _, x in lst)
@@ -84,6 +103,7 @@ nums = {
     'by_city': by_city.most_common(), 'by_country': by_country.most_common(12),
     'years': {str(y): {'passengers': yt[y], 'routes': len(yr_routes[y])} for y in sorted(yt)}, 'last_full_year': last_full,
     'unmapped': missing,
+    'rank_destinations': ranks(0, 10), 'rank_departures': ranks(2, 5),
 }
 json.dump(nums, open(f'{out}/numbers_py.json', 'w'), indent=1, default=str)
 print(json.dumps({k: nums[k] for k in ('months', 'routes_12m', 'passengers_12m', 'foreign_cities_12m', 'countries_12m', 'last_full_year', 'unmapped')}, default=str))

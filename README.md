@@ -1,8 +1,8 @@
 # Where Australia flies
 
-Every scheduled international city pair flown from an Australian city since January 2009, from BITRE's International Airline Activity figures, drawn along great circles on a globe and on an Equal Earth map in [Plotlay](https://www.getplotlay.com). **Live version, with the video:** [getplotlay.com/showcase/flights-from-australia](https://www.getplotlay.com/showcase/flights-from-australia/)
+Every scheduled international city pair flown from an Australian city since January 2009, from BITRE's International Airline Activity figures, drawn along great circles on an Equal Earth map in [Plotlay](https://www.getplotlay.com). **Live version, with the video:** [getplotlay.com/showcase/flights-from-australia](https://www.getplotlay.com/showcase/flights-from-australia/)
 
-![Every international city pair flown from Australia in 2025 on the Equal Earth projection, wider and darker for more passengers](visuals/hero_16x9.jpg)
+![Every international city pair flown from Australia in 2025 on the Equal Earth projection, wider and darker for more passengers, with the top 10 overseas cities and top 5 Australian airports of the year](visuals/hero_16x9.jpg)
 
 **45,618,736 passengers on scheduled international flights to and from Australia in the 12 months September 2025 to August 2026, on 199 city pairs between 12 Australian cities and 73 cities in 37 countries.** Sydney to Singapore (1,756,692) and Melbourne to Singapore (1,755,401) were the busiest pairs. In 2021 the total fell to 1,555,361; in 2025 it was 44,848,534, above 2019's 42,508,455.
 
@@ -22,6 +22,33 @@ Every scheduled international city pair flown from an Australian city since Janu
 | Newcastle | 63,777 |
 | Canberra | 42,279 |
 | Hobart | 21,011 |
+
+## The top 10 and the top 5, 2025
+
+Share of the year's passengers, and the change in share on 2024 in percentage points. A change in points is against the rest, not growth: Singapore's own passengers rose in 2025 while its share fell.
+
+| # | Overseas city | Share | Change, points |
+|---:|---|---:|---:|
+| 1 | Singapore | 14.4% | -0.5 |
+| 2 | Denpasar | 9.2% | -0.2 |
+| 3 | Auckland | 9.2% | -0.5 |
+| 4 | Dubai | 5.4% | +0.0 |
+| 5 | Hong Kong | 5.2% | +0.6 |
+| 6 | Kuala Lumpur | 4.4% | -0.1 |
+| 7 | Doha | 4.0% | +0.4 |
+| 8 | Tokyo | 3.8% | -0.1 |
+| 9 | Bangkok | 3.1% | +0.3 |
+| 10 | Nadi | 2.7% | -0.2 |
+
+| # | Australian airport | Share | Change, points |
+|---:|---|---:|---:|
+| 1 | Sydney | 38.5% | -1.2 |
+| 2 | Melbourne | 27.4% | -0.4 |
+| 3 | Brisbane | 15.5% | +0.6 |
+| 4 | Perth | 12.0% | +0.4 |
+| 5 | Adelaide | 2.6% | +0.3 |
+
+In 2021, with the border closed, the year carried 1,555,361 passengers and its shares swing: Auckland 25.1% (up 13.7 points, the trans-Tasman bubble), Perth down 4.7 points to 5.8%. Every year is in `data/numbers_py.json` (`rank_destinations`, `rank_departures`).
 
 | Calendar year | Passengers | City pairs flown |
 |---|---:|---:|
@@ -48,11 +75,11 @@ Every scheduled international city pair flown from an Australian city since Janu
 | File | What |
 |---|---|
 | [`data/routes_12m.csv`](data/routes_12m.csv) | One row per city pair, the latest 12 months: Australian city, foreign city, country, the airport codes used to draw it, passengers both ways, arriving and leaving |
-| [`data/routes_by_year.csv`](data/routes_by_year.csv) | Passengers by city pair (airport codes, `SYD-SIN`) and calendar year, 2009 to 2025 |
+| [`data/routes_by_year.csv`](data/routes_by_year.csv) | Passengers by city pair (airport codes, `SYD-SIN`) and calendar year, 2009 to 2025, with the overseas city, country, Australian city and airport, which the rankings sum |
 | [`data/chart_top.csv`](data/chart_top.csv), [`data/chart_years.csv`](data/chart_years.csv) | The two charts' data |
 | [`data/numbers.json`](data/numbers.json), [`data/numbers_py.json`](data/numbers_py.json) | Every number on the page and in the video; the totals `01_routes.py` writes, which `02_project.mjs` reads |
 | [`scripts/01_routes.py`](scripts/01_routes.py) | BITRE's workbook to the tables, with the city to airport codes (needs openpyxl) |
-| [`scripts/02_project.mjs`](scripts/02_project.mjs) | The Plotlay example: routes from the table, the linked years, the globe and Equal Earth map pictures (run against a Plotlay checkout) |
+| [`scripts/02_project.mjs`](scripts/02_project.mjs) | The Plotlay example: routes from the table, the linked years, the Equal Earth map pictures with their two rankings (run against a Plotlay checkout) |
 | [`checks/verify_numbers.py`](checks/verify_numbers.py) | Re-reads the workbook directly and compares every quoted number; its output is [`checks/numbers.txt`](checks/numbers.txt) |
 | [`visuals/`](visuals) | The map pictures, the hand drawn version, two charts, the app and the video |
 
@@ -64,6 +91,7 @@ To rebuild: download `international_airline_activity_citypairs_2009tocurrent_082
 - BITRE names cities, not airports. Each city is drawn at its main international airport (Tokyo at NRT, London at LHR, New York at JFK); the codes are in `01_routes.py`. Positions come from OurAirports.
 - Each line is the great circle between the two airports, worked out in Plotlay (a slerp between the two points, about every 1.5 degrees), with its length in km.
 - Colour and width are five classes of passengers: up to 50,000, 200,000, 500,000, 1,000,000 and over.
+- The rankings sum each year's passengers by overseas city and by Australian city. Share is of all passengers that year; the change is in percentage points of share on the year before.
 
 ## Read it carefully
 

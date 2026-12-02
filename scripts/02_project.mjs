@@ -3,7 +3,8 @@
 // CC BY 3.0 AU) made into a routes layer with Routes from a table (core/routes.js): one line per pair along the great
 // circle between the cities' main airports (OurAirports, public domain), the passengers of each calendar year linked as
 // a long table so the time slider steps 2009 to 2025, and the latest 12 months linked as a second table. Coloured and
-// widened by passengers. A points layer of the airports. Map pictures on a globe and on Equal Earth (core/worldproj.js).
+// widened by passengers. A points layer of the airports. Map pictures on Equal Earth (core/worldproj.js) with the top 10
+// overseas cities and top 5 Australian airports of the year beside the map (core/rankings.js).
 //   node scripts/02_project.mjs <plotlay repo> <build dir>
 import fs from 'node:fs';
 import path from 'node:path';
@@ -29,7 +30,7 @@ el.attribution = 'Airports: OurAirports (public domain)';
 for (const a of D.shapesOf(p, dl)) { delete a.data.props.passengers; delete a.data.props.rows; }
 for (const a of D.shapesOf(p, el)) { delete a.data.props.passengers; }
 dl.fields = dl.fields.filter((f) => f.name !== 'passengers' && f.name !== 'rows'); el.fields = el.fields.filter((f) => f.name !== 'passengers');
-const yt = J.tableFromObjects(byYear.map((r) => ({ route: r.route, year: `${r.year}-12-31`, passengers: +r.passengers })), { name: 'Passengers each year' });
+const yt = J.tableFromObjects(byYear.map((r) => ({ route: r.route, year: `${r.year}-12-31`, passengers: +r.passengers, foreign_city: r.foreign_city, country: r.country, australian_city: r.australian_city, departure: r.departure })), { name: 'Passengers each year' });
 const bY = 'b_flightsyears', b12 = 'b_flights12m';
 const ly = J.linkDataset(p, { layer: dl.id, table: yt, blob: bY, name: 'Passengers each year', key: 'route', form: 'long', date: 'year', values: ['passengers'], period: 'year', source: SOURCE });
 const t12 = J.tableFromObjects(m12.map((r) => ({ route: `${r.from}-${r.to}`, australian_city: r.australian_city, foreign_city: r.foreign_city, country: r.country, passengers: +r.passengers, arriving: +r.passengers_arriving, leaving: +r.passengers_leaving })), { name: `Passengers, ${N.months[0].slice(0, 7)} to ${N.months[1].slice(0, 7)}` });
@@ -37,13 +38,19 @@ const l12 = J.linkDataset(p, { layer: dl.id, table: t12, blob: b12, name: 'The l
 const tables = { [ly.dataset.id]: yt, [l12.dataset.id]: t12 };
 S.setDataStyle(p, { layer: dl.id, by: `data:${ly.dataset.id}:passengers`, date: String(LY), method: 'manual', breaks: [50000, 200000, 500000, 1000000], palette: 'custom', custom: { type: 'seq', colours: ['#e9a23b', '#e0702c', '#c7402d', '#962039', '#4f1043'] }, widthBy: { min: 1, max: 6 }, opacity: 0.92, labels: 'none', filter: { hide: ['No data'] } }, tables);
 dl.style.title = 'Passengers in the year, both ways';
-S.setColumnLabels(p, { layer: dl.id, labels: [{ column: 'passengers', dataset: ly.dataset.id, label: 'Passengers in the year' }, { column: 'passengers', dataset: l12.dataset.id, label: 'Passengers, latest 12 months' }, { column: 'arriving', dataset: l12.dataset.id, label: 'Arriving in Australia' }, { column: 'leaving', dataset: l12.dataset.id, label: 'Leaving Australia' }, { column: 'km', label: 'Great circle distance (km)' }] });
+S.setColumnLabels(p, { layer: dl.id, labels: [{ column: 'passengers', dataset: ly.dataset.id, label: 'Passengers in the year' }, { column: 'foreign_city', dataset: ly.dataset.id, label: 'Overseas city' }, { column: 'australian_city', dataset: ly.dataset.id, label: 'Australian city' }, { column: 'departure', dataset: ly.dataset.id, label: 'Australian airport' }, { column: 'country', dataset: ly.dataset.id, label: 'Country' }, { column: 'passengers', dataset: l12.dataset.id, label: 'Passengers, latest 12 months' }, { column: 'arriving', dataset: l12.dataset.id, label: 'Arriving in Australia' }, { column: 'leaving', dataset: l12.dataset.id, label: 'Leaving Australia' }, { column: 'km', label: 'Great circle distance (km)' }] });
 S.setDataStyle(p, { layer: el.id, by: 'field:routes', method: 'manual', breaks: [2, 5, 10], palette: 'blues', labels: 'name' }, {});
 el.style.title = 'Routes from or to the airport';
-// map pictures: a globe from over the Pacific and Equal Earth with the Pacific in the middle, Paper; the globe turns in
-// a video through the years
-CS.addChart(p, { type: 'map', source: `layer:${dl.id}`, title: 'Flights from Australia', subtitle: 'Passengers by city pair: the wider and darker, the more', credit: SOURCE, size: '1:1', theme: 'film', map: { projection: { kind: 'globe', lon: 100, lat: -8, turn: 80 }, ends: true, legend: false } });
-CS.addChart(p, { type: 'map', source: `layer:${dl.id}`, title: `Every international route from Australia, ${LY}`, subtitle: 'Passengers on scheduled flights, both ways, by city pair', credit: SOURCE, size: '16:9', theme: 'film', map: { projection: { kind: 'equal-earth', lon: 130 }, ends: true, legend: true } });
+// map pictures: Equal Earth with the Pacific near the middle, the years on the time slider, and two rankings beside it:
+// the top 10 overseas cities and the top 5 Australian airports, each with its share of the year's passengers and the
+// change in share on the year before (core/rankings.js). Square for a phone and its video, wide for a page.
+const RK = [
+    { dataset: ly.dataset.id, by: 'foreign_city', value: 'passengers', n: 10, title: 'Top 10 overseas cities', change: 'points' },
+    { dataset: ly.dataset.id, by: 'australian_city', value: 'passengers', n: 5, title: 'Top 5 Australian airports', change: 'points' },
+];
+const EE = { projection: { kind: 'equal-earth', lon: 130 }, ends: true, rankings: RK };
+CS.addChart(p, { type: 'map', source: `layer:${dl.id}`, title: 'Flights from Australia', subtitle: 'Passengers by city pair, both ways: the wider and darker, the more', credit: SOURCE, size: '1:1', theme: 'film', map: { ...EE, legend: false } });
+CS.addChart(p, { type: 'map', source: `layer:${dl.id}`, title: `Every international route from Australia, ${LY}`, subtitle: 'Passengers on scheduled flights, both ways, by city pair', credit: SOURCE, size: '16:9', theme: 'film', map: { ...EE, legend: true } });
 p.view = { center: [-5, 145], zoom: 3 };
 const view = (name, note, center, zoom) => V.addView(p, { name, note, mode: 'plan', plan: { center, zoom, basemap: 'paper' } });
 view('Asia and the Pacific', `Singapore, Auckland and Denpasar: the busiest pairs, ${N.top.slice(0, 3).map((t) => t.route).join(', ')}`, [-5, 135], 3.4);
