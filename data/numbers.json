@@ -1,0 +1,276 @@
+{
+ "source": "BITRE, International Airline Activity, city pairs 2009 to current (file of Aug 2026), CC BY 3.0 AU",
+ "months": [
+  "2025-09-01",
+  "2026-08-01"
+ ],
+ "first_month": "2009-01-01",
+ "last_month": "2026-08-01",
+ "routes_12m": 199,
+ "passengers_12m": 45618736,
+ "foreign_cities_12m": 73,
+ "australian_cities_12m": 12,
+ "countries_12m": 37,
+ "top": [
+  {
+   "route": "Sydney to Singapore",
+   "key": "SYD-SIN",
+   "passengers": 1756692
+  },
+  {
+   "route": "Melbourne to Singapore",
+   "key": "MEL-SIN",
+   "passengers": 1755401
+  },
+  {
+   "route": "Perth to Singapore",
+   "key": "PER-SIN",
+   "passengers": 1480187
+  },
+  {
+   "route": "Sydney to Auckland",
+   "key": "SYD-AKL",
+   "passengers": 1324945
+  },
+  {
+   "route": "Perth to Denpasar",
+   "key": "PER-DPS",
+   "passengers": 1182357
+  },
+  {
+   "route": "Melbourne to Denpasar",
+   "key": "MEL-DPS",
+   "passengers": 1147828
+  },
+  {
+   "route": "Melbourne to Auckland",
+   "key": "MEL-AKL",
+   "passengers": 1088460
+  },
+  {
+   "route": "Sydney to Hong Kong",
+   "key": "SYD-HKG",
+   "passengers": 1071788
+  },
+  {
+   "route": "Brisbane to Singapore",
+   "key": "BNE-SIN",
+   "passengers": 1006113
+  },
+  {
+   "route": "Brisbane to Auckland",
+   "key": "BNE-AKL",
+   "passengers": 922544
+  }
+ ],
+ "by_city": [
+  [
+   "Sydney",
+   17364256
+  ],
+  [
+   "Melbourne",
+   12327016
+  ],
+  [
+   "Brisbane",
+   7183277
+  ],
+  [
+   "Perth",
+   5541047
+  ],
+  [
+   "Adelaide",
+   1236596
+  ],
+  [
+   "Gold Coast",
+   786390
+  ],
+  [
+   "Cairns",
+   679746
+  ],
+  [
+   "Darwin",
+   286321
+  ],
+  [
+   "Sunshine Coast",
+   87020
+  ],
+  [
+   "Newcastle",
+   63777
+  ],
+  [
+   "Canberra",
+   42279
+  ],
+  [
+   "Hobart",
+   21011
+  ]
+ ],
+ "by_country": [
+  [
+   "New Zealand",
+   7333069
+  ],
+  [
+   "Singapore",
+   6549204
+  ],
+  [
+   "Indonesia",
+   4722083
+  ],
+  [
+   "China",
+   3713532
+  ],
+  [
+   "Hong Kong (SAR)",
+   2578497
+  ],
+  [
+   "USA",
+   2381383
+  ],
+  [
+   "Malaysia",
+   2292118
+  ],
+  [
+   "United Arab Emirates",
+   2118284
+  ],
+  [
+   "Japan",
+   2096583
+  ],
+  [
+   "Thailand",
+   1766038
+  ],
+  [
+   "Qatar",
+   1427464
+  ],
+  [
+   "Vietnam",
+   1398481
+  ]
+ ],
+ "years": {
+  "2009": {
+   "passengers": 24406900,
+   "routes": 156
+  },
+  "2010": {
+   "passengers": 26790315,
+   "routes": 154
+  },
+  "2011": {
+   "passengers": 28155009,
+   "routes": 159
+  },
+  "2012": {
+   "passengers": 29608992,
+   "routes": 161
+  },
+  "2013": {
+   "passengers": 31344516,
+   "routes": 155
+  },
+  "2014": {
+   "passengers": 33133088,
+   "routes": 154
+  },
+  "2015": {
+   "passengers": 34866649,
+   "routes": 159
+  },
+  "2016": {
+   "passengers": 37616753,
+   "routes": 175
+  },
+  "2017": {
+   "passengers": 39615707,
+   "routes": 185
+  },
+  "2018": {
+   "passengers": 41575313,
+   "routes": 191
+  },
+  "2019": {
+   "passengers": 42508455,
+   "routes": 190
+  },
+  "2020": {
+   "passengers": 9302204,
+   "routes": 192
+  },
+  "2021": {
+   "passengers": 1555361,
+   "routes": 110
+  },
+  "2022": {
+   "passengers": 19078758,
+   "routes": 142
+  },
+  "2023": {
+   "passengers": 35778040,
+   "routes": 177
+  },
+  "2024": {
+   "passengers": 41357825,
+   "routes": 191
+  },
+  "2025": {
+   "passengers": 44848534,
+   "routes": 199
+  }
+ },
+ "last_full_year": 2025,
+ "unmapped": [],
+ "routes_ever": 308,
+ "airports": 119,
+ "matched_years": 305,
+ "unmatched_years": 0,
+ "matched_12m": 199,
+ "unmatched_12m": 0,
+ "longest_12m": [
+  {
+   "key": "SYD-LHR",
+   "route": "Sydney to London",
+   "km": 17021,
+   "passengers": 231739
+  },
+  {
+   "key": "SYD-CDG",
+   "route": "Sydney to Paris",
+   "km": 16944,
+   "passengers": 25050
+  },
+  {
+   "key": "MEL-LHR",
+   "route": "Melbourne to London",
+   "km": 16908,
+   "passengers": 116
+  },
+  {
+   "key": "SYD-FCO",
+   "route": "Sydney to Rome",
+   "km": 16342,
+   "passengers": 10417
+  },
+  {
+   "key": "SYD-JFK",
+   "route": "Sydney to New York",
+   "km": 16014,
+   "passengers": 36807
+  }
+ ]
+}

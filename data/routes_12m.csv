@@ -1,0 +1,200 @@
+australian_city,foreign_city,country,from,to,passengers,passengers_arriving,passengers_leaving
+Sydney,Singapore,Singapore,SYD,SIN,1756692,882515,874177
+Melbourne,Singapore,Singapore,MEL,SIN,1755401,881055,874346
+Perth,Singapore,Singapore,PER,SIN,1480187,733229,746958
+Sydney,Auckland,New Zealand,SYD,AKL,1324945,660912,664033
+Perth,Denpasar,Indonesia,PER,DPS,1182357,593442,588915
+Melbourne,Denpasar,Indonesia,MEL,DPS,1147828,578101,569727
+Melbourne,Auckland,New Zealand,MEL,AKL,1088460,542796,545664
+Sydney,Hong Kong,Hong Kong (SAR),SYD,HKG,1071788,539749,532039
+Brisbane,Singapore,Singapore,BNE,SIN,1006113,501865,504248
+Brisbane,Auckland,New Zealand,BNE,AKL,922544,456748,465796
+Sydney,Denpasar,Indonesia,SYD,DPS,847198,419436,427762
+Melbourne,Hong Kong,Hong Kong (SAR),MEL,HKG,810406,406839,403567
+Sydney,Tokyo,Japan,SYD,NRT,782290,389526,392764
+Sydney,Seoul,Korea,SYD,ICN,781921,388966,392955
+Sydney,Los Angeles,USA,SYD,LAX,738850,376162,362688
+Melbourne,Kuala Lumpur,Malaysia,MEL,KUL,694746,350934,343812
+Sydney,Kuala Lumpur,Malaysia,SYD,KUL,663241,336780,326461
+Perth,Kuala Lumpur,Malaysia,PER,KUL,638768,330115,308653
+Sydney,Nadi,Fiji,SYD,NAN,575904,290593,285311
+Sydney,Dubai,United Arab Emirates,SYD,DXB,574002,297802,276200
+Sydney,Guangzhou,China,SYD,CAN,533641,267449,266192
+Sydney,Bangkok,Thailand,SYD,BKK,522920,271678,251242
+Melbourne,Bangkok,Thailand,MEL,BKK,515172,265784,249388
+Melbourne,Dubai,United Arab Emirates,MEL,DXB,502991,264213,238778
+Sydney,Queenstown,New Zealand,SYD,ZQN,499669,245868,253801
+Melbourne,Ho Chi Minh City,Vietnam,MEL,SGN,488841,245740,243101
+Sydney,Manila,Philippines,SYD,MNL,463861,240760,223101
+Sydney,Ho Chi Minh City,Vietnam,SYD,SGN,457000,231059,225941
+Sydney,Shanghai,China,SYD,PVG,449905,226989,222916
+Sydney,Christchurch,New Zealand,SYD,CHC,439710,214894,224816
+Brisbane,Denpasar,Indonesia,BNE,DPS,437115,219458,217657
+Melbourne,Shanghai,China,MEL,PVG,407633,205933,201700
+Sydney,Doha,Qatar,SYD,DOH,398017,203665,194352
+Melbourne,Guangzhou,China,MEL,CAN,395366,195648,199718
+Melbourne,Christchurch,New Zealand,MEL,CHC,387255,191043,196212
+Melbourne,Doha,Qatar,MEL,DOH,379357,192023,187334
+Brisbane,Tokyo,Japan,BNE,NRT,376576,192082,184494
+Brisbane,Hong Kong,Hong Kong (SAR),BNE,HKG,333726,164111,169615
+Gold Coast,Auckland,New Zealand,OOL,AKL,329469,162633,166836
+Perth,Hong Kong,Hong Kong (SAR),PER,HKG,319556,157119,162437
+Adelaide,Singapore,Singapore,ADL,SIN,319503,161374,158129
+Melbourne,Los Angeles,USA,MEL,LAX,308734,154575,154159
+Brisbane,Dubai,United Arab Emirates,BNE,DXB,302523,157407,145116
+Adelaide,Denpasar,Indonesia,ADL,DPS,290251,146074,144177
+Melbourne,Nadi,Fiji,MEL,NAN,288949,145489,143460
+Melbourne,Queenstown,New Zealand,MEL,ZQN,287540,141869,145671
+Perth,Auckland,New Zealand,PER,AKL,276763,139802,136961
+Sydney,Santiago,Chile,SYD,SCL,274545,136820,137725
+Brisbane,Nadi,Fiji,BNE,NAN,273441,138701,134740
+Perth,Doha,Qatar,PER,DOH,273435,141016,132419
+Brisbane,Guangzhou,China,BNE,CAN,269693,134715,134978
+Brisbane,Christchurch,New Zealand,BNE,CHC,268915,136156,132759
+Brisbane,Doha,Qatar,BNE,DOH,267054,135519,131535
+Sydney,Abu Dhabi,United Arab Emirates,SYD,AUH,263844,133401,130443
+Melbourne,Tokyo,Japan,MEL,NRT,263815,135405,128410
+Sydney,Wellington,New Zealand,SYD,WLG,254906,131262,123644
+Melbourne,Manila,Philippines,MEL,MNL,247328,130538,116790
+Sydney,Vancouver,Canada,SYD,YVR,247192,122517,124675
+Sydney,Honolulu,USA,SYD,HNL,244576,122795,121781
+Perth,Bangkok,Thailand,PER,BKK,240328,125398,114930
+Sydney,London,UK,SYD,LHR,231739,116561,115178
+Sydney,Jakarta,Indonesia,SYD,CGK,224885,115749,109136
+Sydney,San Francisco,USA,SYD,SFO,222784,110448,112336
+Perth,Dubai,United Arab Emirates,PER,DXB,220459,115200,105259
+Brisbane,Queenstown,New Zealand,BNE,ZQN,220413,106410,114003
+Cairns,Tokyo,Japan,CNS,NRT,214460,107710,106750
+Melbourne,Wellington,New Zealand,MEL,WLG,201523,99917,101606
+Brisbane,Taipei,Taiwan,BNE,TPE,201352,96237,105115
+Sydney,Dallas,USA,SYD,DFW,197698,85299,112399
+Melbourne,Colombo,Sri Lanka,MEL,CMB,192828,98943,93885
+Brisbane,Seoul,Korea,BNE,ICN,188820,95242,93578
+Brisbane,Manila,Philippines,BNE,MNL,185389,91975,93414
+Brisbane,Wellington,New Zealand,BNE,WLG,182078,91013,91065
+Brisbane,Port Moresby,Papua New Guinea,BNE,POM,174760,88595,86165
+Adelaide,Kuala Lumpur,Malaysia,ADL,KUL,173410,86585,86825
+Sydney,Beijing,China,SYD,PEK,168601,86640,81961
+Brisbane,Vancouver,Canada,BNE,YVR,168171,83969,84202
+Sydney,Xiamen,China,SYD,XMN,161920,82778,79142
+Melbourne,New Delhi,India,MEL,DEL,160605,79725,80880
+Brisbane,Los Angeles,USA,BNE,LAX,156038,80750,75288
+Sydney,Johannesburg,South Africa,SYD,JNB,153609,79012,74597
+Melbourne,Abu Dhabi,United Arab Emirates,MEL,AUH,152689,73871,78818
+Melbourne,Xiamen,China,MEL,XMN,152366,78460,73906
+Brisbane,Shanghai,China,BNE,PVG,149991,76413,73578
+Brisbane,Bangkok,Thailand,BNE,BKK,149796,74467,75329
+Perth,London,UK,PER,LHR,146308,79479,66829
+Melbourne,San Francisco,USA,MEL,SFO,145317,73418,71899
+Brisbane,Ho Chi Minh City,Vietnam,BNE,SGN,143203,71476,71727
+Sydney,Taipei,Taiwan,SYD,TPE,141129,68877,72252
+Melbourne,Jakarta,Indonesia,MEL,CGK,137003,69631,67372
+Sydney,New Delhi,India,SYD,DEL,135869,66170,69699
+Perth,Johannesburg,South Africa,PER,JNB,135680,68096,67584
+Brisbane,Port Vila,Vanuatu,BNE,VLI,134973,67482,67491
+Melbourne,Santiago,Chile,MEL,SCL,131711,66860,64851
+Gold Coast,Denpasar,Indonesia,OOL,DPS,130484,70580,59904
+Sydney,Istanbul,Turkey,SYD,IST,127962,62356,65606
+Brisbane,Osaka,Japan,BNE,KIX,127798,63841,63957
+Melbourne,Phuket,Thailand,MEL,HKT,127785,64287,63498
+Perth,Ho Chi Minh City,Vietnam,PER,SGN,126565,65953,60612
+Melbourne,Taipei,Taiwan,MEL,TPE,125387,61631,63756
+Darwin,Singapore,Singapore,DRW,SIN,124971,61996,62975
+Cairns,Osaka,Japan,CNS,KIX,124292,63488,60804
+Melbourne,Chengdu,China,MEL,TFU,118819,57279,61540
+Sydney,Chengdu,China,SYD,TFU,118345,56154,62191
+Brisbane,San Francisco,USA,BNE,SFO,114287,57585,56702
+Sydney,Phuket,Thailand,SYD,HKT,111431,54760,56671
+Melbourne,Beijing,China,MEL,PEK,108231,55209,53022
+Cairns,Singapore,Singapore,CNS,SIN,106337,50799,55538
+Adelaide,Doha,Qatar,ADL,DOH,103325,54268,49057
+Sydney,Bangalore,India,SYD,BLR,102711,51932,50779
+Brisbane,Kuala Lumpur,Malaysia,BNE,KUL,101906,52358,49548
+Adelaide,Dubai,United Arab Emirates,ADL,DXB,101776,54166,47610
+Darwin,Denpasar,Indonesia,DRW,DPS,100209,50514,49695
+Perth,Phuket,Thailand,PER,HKT,98606,50556,48050
+Sydney,Osaka,Japan,SYD,KIX,98427,48900,49527
+Adelaide,Auckland,New Zealand,ADL,AKL,98081,48165,49916
+Sydney,Colombo,Sri Lanka,SYD,CMB,95610,49817,45793
+Sydney,Hanoi,Vietnam,SYD,HAN,92874,46086,46788
+Perth,Tokyo,Japan,PER,NRT,90334,44483,45851
+Melbourne,Hanoi,Vietnam,MEL,HAN,89998,43565,46433
+Gold Coast,Christchurch,New Zealand,OOL,CHC,89599,44932,44667
+Perth,Manila,Philippines,PER,MNL,88067,45011,43056
+Sydney,Haikou,China,SYD,HAK,84128,37901,46227
+Melbourne,Bandar Seri Begawan,Brunei,MEL,BWN,81694,41776,39918
+Sydney,Noumea,New Caledonia,SYD,NOU,80069,41739,38330
+Melbourne,Dallas,USA,MEL,DFW,72858,34768,38090
+Melbourne,Haikou,China,MEL,HAK,70650,33736,36914
+Cairns,Denpasar,Indonesia,CNS,DPS,70555,35104,35451
+Gold Coast,Queenstown,New Zealand,OOL,ZQN,66850,33672,33178
+Melbourne,Istanbul,Turkey,MEL,IST,66345,33285,33060
+Sydney,Rarotonga,Cook Islands,SYD,RAR,63875,32135,31740
+Newcastle,Denpasar,Indonesia,NTL,DPS,63777,31204,32573
+Brisbane,Noumea,New Caledonia,BNE,NOU,61737,30345,31392
+Brisbane,Apia,Western Samoa,BNE,APW,61515,30750,30765
+Gold Coast,Wellington,New Zealand,OOL,WLG,60058,29773,30285
+Sydney,Port Vila,Vanuatu,SYD,VLI,59258,29587,29671
+Sunshine Coast,Auckland,New Zealand,MCY,AKL,59232,28579,30653
+Sydney,Hamilton,New Zealand,SYD,HLZ,57828,29151,28677
+Perth,Mauritius,Mauritius,PER,MRU,56078,28532,27546
+Brisbane,Dallas,USA,BNE,DFW,55451,27280,28171
+Gold Coast,Hamilton,New Zealand,OOL,HLZ,54705,26924,27781
+Brisbane,Honiara,Solomon Islands,BNE,HIR,54077,28198,25879
+Perth,Jakarta,Indonesia,PER,CGK,53304,28676,24628
+Sydney,Houston,USA,SYD,IAH,53040,24485,28555
+Sydney,Shenzhen,China,SYD,SZX,52988,27314,25674
+Adelaide,Guangzhou,China,ADL,CAN,52924,26966,25958
+Perth,Guangzhou,China,PER,CAN,50971,25364,25607
+Melbourne,Hangzhou,China,MEL,HGH,50366,25339,25027
+Melbourne,Shenzhen,China,MEL,SZX,49002,24441,24561
+Gold Coast,Dunedin,New Zealand,OOL,DUD,48886,24222,24664
+Melbourne,Nanjing,China,MEL,NKG,47271,25507,21764
+Sydney,Qingdao,China,SYD,TAO,46655,23936,22719
+Cairns,Port Moresby,Papua New Guinea,CNS,POM,43920,22023,21897
+Cairns,Christchurch,New Zealand,CNS,CHC,41557,19164,22393
+Sydney,Nanjing,China,SYD,NKG,40681,21072,19609
+Perth,Rome,Italy,PER,FCO,37086,17787,19299
+Sydney,New York,USA,SYD,JFK,36807,19616,17191
+Cairns,Auckland,New Zealand,CNS,AKL,36524,17222,19302
+Melbourne,Seoul,Korea,MEL,ICN,36483,17571,18912
+Sydney,Toronto,Canada,SYD,YYZ,34147,17340,16807
+Darwin,Dili,East Timor,DRW,DIL,33709,17020,16689
+Adelaide,Nadi,Fiji,ADL,NAN,33702,17152,16550
+Brisbane,Cebu,Philippines,BNE,CEB,32006,15853,16153
+Sydney,Wuhan,China,SYD,WUH,30973,16063,14910
+Adelaide,Hong Kong,Hong Kong (SAR),ADL,HKG,28970,14826,14144
+Cairns,Nadi,Fiji,CNS,NAN,28050,13233,14817
+Sunshine Coast,Denpasar,Indonesia,MCY,DPS,27788,13125,14663
+Canberra,Nadi,Fiji,CBR,NAN,26674,13175,13499
+Perth,Paris,France,PER,CDG,26195,15160,11035
+Sydney,Paris,France,SYD,CDG,25050,12855,12195
+Sydney,Tongatapu,Tonga,SYD,TBU,23973,12181,11792
+Melbourne,Honolulu,USA,MEL,HNL,22881,12123,10758
+Brisbane,Nauru,Nauru,BNE,INU,21994,11288,10706
+Sydney,Hangzhou,China,SYD,HGH,21597,11274,10323
+Sydney,Port Moresby,Papua New Guinea,SYD,POM,21139,11015,10124
+Hobart,Auckland,New Zealand,HBA,AKL,21011,10369,10642
+Darwin,Kuala Lumpur,Malaysia,DRW,KUL,20047,10988,9059
+Sydney,Sapporo,Japan,SYD,CTS,18591,9322,9269
+Sydney,Chongqing,China,SYD,CKG,17908,9082,8826
+Sydney,Xi'an,China,SYD,XIY,16507,9181,7326
+Melbourne,Qingdao,China,MEL,TAO,15266,8849,6417
+Brisbane,Rarotonga,Cook Islands,BNE,RAR,14566,7141,7425
+Adelaide,Christchurch,New Zealand,ADL,CHC,14548,7308,7240
+Cairns,Hong Kong,Hong Kong (SAR),CNS,HKG,14051,7241,6810
+Brisbane,Espiritu Santo,Vanuatu,BNE,SON,13496,6564,6932
+Adelaide,San Francisco,USA,ADL,SFO,12062,5996,6066
+Sydney,Rome,Italy,SYD,FCO,10417,4951,5466
+Brisbane,Palau,Palau,BNE,ROR,10147,4977,5170
+Canberra,Denpasar,Indonesia,CBR,DPS,9329,4777,4552
+Adelaide,Shanghai,China,ADL,PVG,8044,4159,3885
+Sydney,Zhengzhou,China,SYD,CGO,7833,3892,3941
+Darwin,Guangzhou,China,DRW,CAN,7385,3952,3433
+Sydney,Jinan,China,SYD,TNA,7207,4089,3118
+Gold Coast,Nadi,Fiji,OOL,NAN,6339,3339,3000
+Canberra,Doha,Qatar,CBR,DOH,6276,3287,2989
+Brisbane,Munda,Solomon Islands,BNE,MUA,1613,0,1613
+Sydney,Apia,Western Samoa,SYD,APW,709,310,399
+Sydney,Tianjin,China,SYD,TSN,665,320,345
+Melbourne,London,UK,MEL,LHR,116,116,0

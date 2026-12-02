@@ -1,0 +1,15 @@
+months: workbook ['2025-09-01', '2026-08-01']  numbers.json ['2025-09-01', '2026-08-01']
+passengers, latest 12 months: workbook 45,618,736  numbers.json 45,618,736
+city pairs, latest 12 months: workbook 199  numbers.json 199
+Australian cities, latest 12 months: workbook 12  numbers.json 12
+passengers 2009: workbook 24,406,900  numbers.json 24,406,900
+passengers 2019: workbook 42,508,455  numbers.json 42,508,455
+passengers 2020: workbook 9,302,204  numbers.json 9,302,204
+passengers 2021: workbook 1,555,361  numbers.json 1,555,361
+passengers 2025: workbook 44,848,534  numbers.json 44,848,534
+top 5 pairs: [('Sydney-Singapore', 1756692), ('Melbourne-Singapore', 1755401), ('Perth-Singapore', 1480187), ('Sydney-Auckland', 1324945), ('Perth-Denpasar', 1182357)]
+Sydney to Singapore: workbook 1,756,692  numbers.json 1,756,692
+Melbourne to Singapore: workbook 1,755,401  numbers.json 1,755,401
+Sydney to London: workbook 231,739  numbers.json 231,739
+Perth to London: workbook 146,308  numbers.json 146,308
+OK
